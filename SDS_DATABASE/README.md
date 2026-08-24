@@ -9,26 +9,26 @@ Inventario de los archivos sísmicos continuos en formato SDS (SeisComP Data Str
 
 ## Resumen general
 
-| Base de datos | Ruta | Rango | Estaciones | Área |
-|---------------|------|-------|-----------|------|
-| [GEMA-UdeC](#gema-udec) | `/store4/archive` | 2016–2026 | 16 | Red propia UdeC — Biobío / Araucanía |
-| [SDS-CALLAQUI](#sds-callaqui) | `/store5/SDS/SDS-CALLAQUI` | 2016–2026 | 11 | Volcán Callaqui |
-| [SDS-LONQUIMAY](#sds-lonquimay) | `/store5/SDS/SDS-LONQUIMAY` | 2016–2025 | 10 | Volcán Lonquimay |
-| [SDS-COPAHUE](#sds-copahue) | `/store4/SDS/SDS-COPAHUE` | 2012–2026 | 16 | Volcán Copahue |
-| [SDS-NEVADOSCHILLAN](#sds-nevadoschillan) | `/store4/SDS/SDS-NEVADOSCHILLAN` | 2012–2023 | 9 | Volcán Nevados de Chillán |
-| [SDS-DESCABEZADO](#sds-descabezado) | `/store4/SDS/SDS-DESCABEZADO` | 2016–2025 | 6 | Volcán Descabezado Grande |
-| [SDS-MAULE](#sds-maule) | `/store4/SDS/SDS-MAULE` | 2022–2025 | 8 | Zona de subducción Maule |
-| [SDS-VILLARRICA](#sds-villarrica) | `/store4/SDS/SDS-VILLARRICA` | 2014–2023 | 24 | Volcán Villarrica |
-| [SDS-CHOSHUENCO](#sds-choshuenco) | `/store5/SDS/SDS-CHOSHUENCO` | 2019–2025 | 6 | Volcán Choshuenco |
-| [SDS-HUILOHUILO](#sds-huilohuilo) | `/store5/SDS/SDS-HUILOHUILO` | 2023–2024 | 21 | Reserva Huilo-Huilo |
-| [SDS-LLAIMA](#sds-llaima) | `/store5/SDS/SDS-LLAIMA` | 2015 | 33 | Volcán Llaima |
-| [SDS-TAITAO](#sds-taitao) | `/store5/SDS/SDS-TAITAO` | 2019–2021 | 12 | Península de Taitao |
-| [SDS-PETEROA](#sds-peteroa) | `/store4/SDS/SDS-PETEROA` | 2024–2025 | 5 | Volcán Peteroa |
-| [SDS-ATACAMA](#sds-atacama) | `/store4/SDS/SDS-ATACAMA` | 2020–2026 | >150 | Norte de Chile — Atacama |
-| [SDS-TENIENTE](#sds-teniente) | `/store1/SDS/SDS-TENIENTE` | 2024–2026 | ~55 | Mina El Teniente |
-| [SDS-GEOTEAM](#sds-geoteam) | `/store5/SDS/SDS-GEOTEAM` | 2013–2015 | ~48 | Campaña temporal Geoteam |
-| [SDS-ARAUCO](#sds-arauco) | `/store5/SDS/SDS-ARAUCO` | 2010–2011 | ~91 | Secuencia de Arauco 2010 |
-| [store6/SDS](#store6sds-archivo-maestro) | `/store6/SDS` | 2010–2026 | >300 | **Archivo maestro consolidado** |
+| Base de datos | Rango | Estaciones | Área |
+|---------------|-------|-----------|------|
+| [GEMA-UdeC](#gema-udec) | 2016–2026 | 16 | Red propia UdeC — Biobío / Araucanía |
+| [SDS-CALLAQUI](#sds-callaqui) | 2016–2026 | 11 | Volcán Callaqui |
+| [SDS-LONQUIMAY](#sds-lonquimay) | 2016–2025 | 10 | Volcán Lonquimay |
+| [SDS-COPAHUE](#sds-copahue) | 2012–2026 | 16 | Volcán Copahue |
+| [SDS-NEVADOSCHILLAN](#sds-nevadoschillan) | 2012–2023 | 9 | Volcán Nevados de Chillán |
+| [SDS-DESCABEZADO](#sds-descabezado) | 2016–2025 | 6 | Volcán Descabezado Grande |
+| [SDS-MAULE](#sds-maule) | 2022–2025 | 8 | Zona de subducción Maule |
+| [SDS-VILLARRICA](#sds-villarrica) | 2014–2023 | 24 | Volcán Villarrica |
+| [SDS-CHOSHUENCO](#sds-choshuenco) | 2019–2025 | 6 | Volcán Choshuenco |
+| [SDS-HUILOHUILO](#sds-huilohuilo) | 2023–2024 | 21 | Reserva Huilo-Huilo |
+| [SDS-LLAIMA](#sds-llaima) | 2015 | 33 | Volcán Llaima |
+| [SDS-TAITAO](#sds-taitao) | 2019–2021 | 12 | Península de Taitao |
+| [SDS-PETEROA](#sds-peteroa) | 2024–2025 | 5 | Volcán Peteroa |
+| [SDS-ATACAMA](#sds-atacama) | 2020–2026 | >150 | Norte de Chile — Atacama |
+| [SDS-TENIENTE](#sds-teniente) | 2024–2026 | ~55 | Mina El Teniente |
+| [SDS-GEOTEAM](#sds-geoteam) | 2013–2015 | ~48 | Campaña temporal Geoteam |
+| [SDS-ARAUCO](#sds-arauco) | 2010–2011 | ~91 | Secuencia de Arauco 2010 |
+| [store6/SDS](#store6sds-archivo-maestro) | 2010–2026 | >300 | **Archivo maestro consolidado** |
 
 ---
 
