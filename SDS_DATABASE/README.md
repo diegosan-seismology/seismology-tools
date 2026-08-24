@@ -17,7 +17,7 @@ Inventario de los archivos sísmicos continuos en formato SDS (SeisComP Data Str
 | [SDS-COPAHUE](#sds-copahue) | 2012–2026 | 16 | Volcán Copahue |
 | [SDS-NEVADOSCHILLAN](#sds-nevadoschillan) | 2012–2023 | 9 | Volcán Nevados de Chillán |
 | [SDS-DESCABEZADO](#sds-descabezado) | 2016–2025 | 6 | Volcán Descabezado Grande |
-| [SDS-MAULE](#sds-maule) | 2022–2025 | 8 | Zona de subducción Maule |
+| [SDS-MAULE](#sds-maule) | 2022–2025 | 8 | Volcán Laguna del Maule |
 | [SDS-VILLARRICA](#sds-villarrica) | 2014–2023 | 24 | Volcán Villarrica |
 | [SDS-CHOSHUENCO](#sds-choshuenco) | 2019–2025 | 6 | Volcán Choshuenco |
 | [SDS-HUILOHUILO](#sds-huilohuilo) | 2023–2024 | 21 | Reserva Huilo-Huilo |
@@ -170,7 +170,7 @@ Inventario de los archivos sísmicos continuos en formato SDS (SeisComP Data Str
 
 **Ruta:** `/store4/SDS/SDS-MAULE`  
 **Red:** `TC`  
-**Descripción:** Red sísmica en la zona de subducción de Maule.
+**Descripción:** Red OVDAS para el volcán Laguna del Maule.
 
 | Estación | Rango |
 |----------|-------|
