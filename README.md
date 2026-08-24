@@ -14,6 +14,7 @@ Cada herramienta está diseñada como un pipeline independiente y autocontenido:
 |-------------|-------------|---------------|
 | **AUTOLOC** | Detección y localización automática de sismos en datos continuos SDS | [→ ver detalle](AUTOLOC.md) |
 | **RELOC1D** | Relocalización sísmica con búsqueda masiva de modelos de velocidad 1D (VELEST) | [→ ver detalle](RELOC1D.md) |
+| **RELOC3D** | Tomografía sísmica 3D (Vp, Vp/Vs) y relocalización con ángulos de mecanismo focal (SIMUL2023) | [→ ver detalle](RELOC3D.md) |
 | **TREMOR** | Detección y localización de tremor volcánico (covseisnet) | [→ ver detalle](TREMOR.md) |
 | **MAGNITUDES** | Cálculo automático de Mw, Ml y parámetros de fuente espectral (SourceSpec) | [→ ver detalle](MAGNITUDES.md) |
 
