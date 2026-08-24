@@ -20,6 +20,14 @@ Cada herramienta está diseñada como un pipeline independiente y autocontenido:
 
 ---
 
+## Bases de datos sísmicas disponibles
+
+Inventario de los archivos SDS continuos en los servidores del laboratorio: redes, estaciones y rangos temporales de cada proyecto.
+
+[→ Ver inventario completo de bases de datos](SDS_DATABASE/README.md)
+
+---
+
 ## Contacto
 
 **Diego González-Vidal**  

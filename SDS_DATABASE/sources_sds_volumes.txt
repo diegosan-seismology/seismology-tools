@@ -1,0 +1,5 @@
+/store1/SDS
+/store4/SDS
+/store5/SDS
+/store6/SDS
+/store4/archive
