@@ -36,7 +36,7 @@ Inventario de los archivos sísmicos continuos en formato SDS (SeisComP Data Str
 
 **Ruta:** `/store4/archive`  
 **Red:** `GM`  
-**Descripción:** Red sismológica propia del grupo de Geofísica y Modelado Ambiental (GEMA) de la UdeC. Cubre el arco volcánico entre Lonquimay y Callaqui.
+**Descripción:** Red sismológica del Proyecto de Monitoreo Volcánico de Alto Biobío (GEMA) de la UdeC. Cubre el arco volcánico entre Lonquimay y Callaqui.
 
 | Estación | Rango |
 |----------|-------|
