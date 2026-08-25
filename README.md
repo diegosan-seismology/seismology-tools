@@ -4,7 +4,7 @@ Herramientas de procesamiento sísmico desarrolladas para investigación y docen
 
 Cada herramienta está diseñada como un pipeline independiente y autocontenido: clona el repositorio, edita un único archivo de configuración (`config.py`) y corre los scripts en orden.
 
-> El código fuente de cada herramienta está en repositorios privados. Si eres estudiante o colaborador y necesitas acceso, contáctame directamente.
+> **Acceso:** Los repositorios son de acceso libre previa solicitud personal. Si eres estudiante, investigador o colaborador interesado, escríbeme directamente a diegogonzalezv@udec.cl y te agrego como colaborador en GitHub.
 
 ---
 
