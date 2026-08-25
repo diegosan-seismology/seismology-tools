@@ -28,7 +28,7 @@ Inventario de los archivos sísmicos continuos en formato SDS (SeisComP Data Str
 | [SDS-TENIENTE](#sds-teniente) | 2024–2026 | ~55 | Mina El Teniente |
 | [SDS-GEOTEAM](#sds-geoteam) | 2013–2015 | ~48 | Campaña temporal Geoteam |
 | [SDS-ARAUCO](#sds-arauco) | 2010–2011 | ~91 | Secuencia de Arauco 2010 |
-| [store6/SDS](#store6sds-archivo-maestro) | 2010–2026 | >300 | **Archivo maestro consolidado** |
+| [SDS-MASTER](#store6sds-archivo-maestro) | 2010–2026 | >300 | **Archivo maestro consolidado** |
 
 ---
 
