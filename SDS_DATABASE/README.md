@@ -11,7 +11,7 @@ Inventario de los archivos sísmicos continuos en formato SDS (SeisComP Data Str
 
 | Base de datos | Rango | Estaciones | Área |
 |---------------|-------|-----------|------|
-| [GEMA-UdeC](#gema-udec) | 2016–2026 | 16 | Red propia UdeC — Biobío / Araucanía |
+| [GEMA-UdeC](#gema-udec) | 2016–2026 | 16 | Red UdeC Alto Biobío |
 | [SDS-CALLAQUI](#sds-callaqui) | 2016–2026 | 11 | Volcán Callaqui |
 | [SDS-LONQUIMAY](#sds-lonquimay) | 2016–2025 | 10 | Volcán Lonquimay |
 | [SDS-COPAHUE](#sds-copahue) | 2012–2026 | 16 | Volcán Copahue |
