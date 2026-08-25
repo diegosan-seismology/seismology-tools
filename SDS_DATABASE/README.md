@@ -28,7 +28,7 @@ Inventario de los archivos sísmicos continuos en formato SDS (SeisComP Data Str
 | [SDS-TENIENTE](#sds-teniente) | 2024–2026 | ~55 | Mina El Teniente |
 | [SDS-GEOTEAM](#sds-geoteam) | 2013–2015 | ~48 | Campaña temporal Geoteam |
 | [SDS-ARAUCO](#sds-arauco) | 2010–2011 | ~91 | Secuencia de Arauco 2010 |
-| [SDS-MASTER](#sds-master--archivo-maestro) | 2010–2026 | >300 | **Archivo maestro consolidado** |
+| [SDS-MASTER](#sds-master--archivo-maestro) | 2010–2026 | >300 | **Respaldo de la base de datos** |
 
 ---
 
@@ -350,7 +350,7 @@ Inventario de los archivos sísmicos continuos en formato SDS (SeisComP Data Str
 ## SDS-MASTER — Archivo maestro
 
 **Ruta:** `/store6/SDS-MASTER`  
-**Descripción:** Archivo consolidado que agrupa todas las bases de datos anteriores en una sola estructura SDS. Es el **archivo de referencia principal** del servidor — si buscas datos de cualquier proyecto, probablemente estén aquí.
+**Descripción:** Respaldo consolidado de todas las bases de datos del laboratorio en una sola estructura SDS.
 
 - **Rango total:** 2010–2026  
 - **Redes:** 3A, 3H, 3V, 9G, AD, C, C1, CP, CX, GM, GT, IU, LL, RI, TC, VV, XS, XX, XY, XZ, Y6, YY, Z7  
