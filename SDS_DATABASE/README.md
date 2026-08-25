@@ -28,7 +28,7 @@ Inventario de los archivos sísmicos continuos en formato SDS (SeisComP Data Str
 | [SDS-TENIENTE](#sds-teniente) | 2024–2026 | ~55 | Mina El Teniente |
 | [SDS-GEOTEAM](#sds-geoteam) | 2013–2015 | ~48 | Campaña temporal Geoteam |
 | [SDS-ARAUCO](#sds-arauco) | 2010–2011 | ~91 | Secuencia de Arauco 2010 |
-| [SDS-MASTER](#store6sds-archivo-maestro) | 2010–2026 | >300 | **Archivo maestro consolidado** |
+| [SDS-MASTER](#sds-master--archivo-maestro) | 2010–2026 | >300 | **Archivo maestro consolidado** |
 
 ---
 
@@ -347,9 +347,9 @@ Inventario de los archivos sísmicos continuos en formato SDS (SeisComP Data Str
 
 ---
 
-## store6/SDS — Archivo maestro
+## SDS-MASTER — Archivo maestro
 
-**Ruta:** `/store6/SDS`  
+**Ruta:** `/store6/SDS-MASTER`  
 **Descripción:** Archivo consolidado que agrupa todas las bases de datos anteriores en una sola estructura SDS. Es el **archivo de referencia principal** del servidor — si buscas datos de cualquier proyecto, probablemente estén aquí.
 
 - **Rango total:** 2010–2026  
@@ -357,4 +357,4 @@ Inventario de los archivos sísmicos continuos en formato SDS (SeisComP Data Str
 - **Estaciones únicas:** >300  
 - **Contenido:** superposición de todos los proyectos listados arriba, más estaciones adicionales de redes permanentes (C, C1, RI)
 
-> Si usas AUTOLOC u otra herramienta del laboratorio, apunta `archive_path` a la ruta del proyecto específico (más liviana) o a `/store6/SDS` (completa).
+> Si usas AUTOLOC u otra herramienta del laboratorio, apunta `archive_path` a la ruta del proyecto específico (más liviana) o a `/store6/SDS-MASTER` (completa).
