@@ -26,7 +26,7 @@ Inventario de los archivos sísmicos continuos en formato SDS (SeisComP Data Str
 | [SDS-PETEROA](#sds-peteroa) | 2024–2025 | 5 | Volcán Peteroa |
 | [SDS-ATACAMA](#sds-atacama) | 2020–2026 | >150 | Norte de Chile — Atacama |
 | [SDS-TENIENTE](#sds-teniente) | 2024–2026 | ~55 | Mina El Teniente |
-| [SDS-GEOTEAM](#sds-geoteam) | 2013–2015 | ~48 | Campaña temporal Geoteam |
+| [SDS-GEOTEAM](#sds-geoteam) | 2013–2015 | ~48 | Red temporal Maule-Biobío |
 | [SDS-ARAUCO](#sds-arauco) | 2010–2011 | ~91 | Secuencia de Arauco 2010 |
 | [SDS-MASTER](#sds-master--archivo-maestro) | 2010–2026 | >300 | **Respaldo de la base de datos** |
 
