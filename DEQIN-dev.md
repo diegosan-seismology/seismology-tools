@@ -1,8 +1,8 @@
-# DEQIN-dev — Monitor sísmico en tiempo real
+# DEQIN-dev — Monitor volcánico en tiempo real
 
 ## ¿Qué hace?
 
-DEQIN-dev es un pipeline de monitoreo sísmico en tiempo real diseñado para la red GEMA-UdeC en el Alto Biobío. Procesa datos continuos en vivo desde un archivo SDS y produce automáticamente localizaciones hipocentrales y magnitudes cada vez que detecta un sismo.
+DEQIN-dev es un sistema de monitoreo volcánico en tiempo real diseñado para la red GEMA-UdeC en el Alto Biobío. Integra múltiples fuentes de datos — sismicidad, tremor volcánico y cámaras — para caracterizar automáticamente la actividad de los volcanes de la zona. El módulo sísmico procesa datos continuos desde un archivo SDS y produce localizaciones hipocentrales y magnitudes automáticas; los módulos de tremor y cámaras están en desarrollo activo.
 
 El sistema corre en producción como servicio systemd (timer cada 1 minuto) y está diseñado para operar de forma autónoma y no supervisada.
 
