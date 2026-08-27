@@ -14,7 +14,7 @@ Cada herramienta está diseñada como un pipeline independiente y autocontenido:
 |-------------|-------------|---------------|-------------|
 | **AUTOLOC** | Detección y localización automática de sismos en datos continuos SDS | [→ ver detalle](AUTOLOC.md) | [GitHub](https://github.com/diegogonzalezvidal/AUTOLOC) |
 | **RELOC1D** | Relocalización sísmica con búsqueda masiva de modelos de velocidad 1D (VELEST) | [→ ver detalle](RELOC1D.md) | [GitHub](https://github.com/diegogonzalezvidal/RELOC1D) |
-| **RELOC3D** | Tomografía sísmica 3D (Vp, Vp/Vs) y relocalización con ángulos de mecanismo focal (SIMUL2023) | [→ ver detalle](RELOC3D.md) | [GitHub](https://github.com/diegogonzalezvidal/RELOC3D) |
+| **RELOC3D** | Tomografía sísmica 3D y relocalización absoluta (SIMUL2023) | [→ ver detalle](RELOC3D.md) | [GitHub](https://github.com/diegogonzalezvidal/RELOC3D) |
 | **TREMOR** | Detección y localización de tremor volcánico (covseisnet) | [→ ver detalle](TREMOR.md) | [GitHub](https://github.com/diegogonzalezvidal/TREMOR) |
 | **MAGNITUDES** | Cálculo automático de Mw, Ml y parámetros de fuente espectral (SourceSpec) | [→ ver detalle](MAGNITUDES.md) | [GitHub](https://github.com/diegogonzalezvidal/MAGNITUDES) |
 | **DEQIN-dev** | Monitor volcánico en tiempo real — sismicidad, tremor y cámaras (red GEMA-UdeC, Alto Biobío) | [→ ver detalle](DEQIN-dev.md) | [GitHub](https://github.com/diegogonzalezvidal/DEQIN-dev) |
