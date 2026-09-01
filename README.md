@@ -18,6 +18,7 @@ Cada herramienta está diseñada como un pipeline independiente y autocontenido:
 | **TREMOR** | Detección y localización de tremor volcánico (covseisnet) | [→ ver detalle](TREMOR.md) | [GitHub](https://github.com/diegogonzalezvidal/TREMOR) |
 | **MAGNITUDES** | Cálculo automático de Mw, Ml y parámetros de fuente espectral (SourceSpec) | [→ ver detalle](MAGNITUDES.md) | [GitHub](https://github.com/diegogonzalezvidal/MAGNITUDES) |
 | **DEQIN-dev** | Monitor volcánico en tiempo real — sismicidad, tremor y cámaras (red GEMA-UdeC, Alto Biobío) | [→ ver detalle](DEQIN-dev.md) | [GitHub](https://github.com/diegogonzalezvidal/DEQIN-dev) |
+| **PICKER** | Picking manual de fases sísmicas y polaridades con SeisGram2K (SDS + inventory) | [→ ver detalle](PICKER.md) | [GitHub](https://github.com/diegogonzalezvidal/PICKER) |
 
 ---
 
