@@ -5,7 +5,7 @@
 DEQIN-dev es un sistema de monitoreo volcánico en tiempo real para la red GEMA-UdeC en el Alto Biobío, Chile. Integra tres fuentes de información en un pipeline modular y autónomo:
 
 - **Sismicidad**: detecta, localiza y calcula magnitudes de sismos automáticamente
-- **Tremor volcánico**: computa el ancho espectral de la matriz de covarianza por grupo de estaciones como indicador de actividad fumarólica y tremor
+- **Tremor volcánico**: SSAM (espectro de amplitud) o amplitud wavelet en una estación por volcán; alternativamente, ancho espectral de la matriz de covarianza de un grupo de estaciones
 - **Cámaras**: monitoreo visual con IA para análisis de fumarolas (en desarrollo)
 
 El sistema corre en producción de forma continua (loop sin intervalo fijo — reinicia al terminar cada ciclo) y está diseñado para operar de forma autónoma y no supervisada.
@@ -49,19 +49,28 @@ Archivo SDS (últimas N horas en realtime / rango de fechas en histórico)
 
 ## Pipeline de tremor volcánico
 
+Un método a la vez, elegido con `tremor_method` en `config_tremor.py`:
+
 ```
 Archivo SDS (día actual en realtime / rango en histórico)
         │
-   [Job 3 — run_detect_tremor.py]   (por cada grupo de estaciones)
-        │   Filtro de gaps y calidad mínima de datos
-        │   Resampleo, bandpass, normalización temporal
-        │   Matriz de covarianza (covseisnet)
-        │   Spectral width → indicador de tremor/fumarola
-        ▼
-   outputs/spectral_width/<grupo>/YYYYMMDD.pickle
+   [Job 3 — run_detect_tremor.py]
+        │
+        ├── 'ssam' (por defecto) — una estación por volcán, componente vertical
+        │     Remuestreo a 25 Hz, ventanas de 600 s con 50 % de traslape
+        │     Espectro de amplitud (promedio de segmentos FFT de 1024 muestras)
+        │     → 512 frecuencias, amplitud calibrada con armónicos sintéticos
+        │     → outputs/ssam/<volcán>/<NET.STA.CHA>/YYYYMMDD.pickle
+        │
+        ├── 'wavelet' — misma estación y ventanas, wavelet de Morlet
+        │     → outputs/wavelet/<volcán>/<NET.STA.CHA>/YYYYMMDD.pickle
+        │
+        └── 'spectral_width' — por grupo de estaciones
+              Matriz de covarianza (covseisnet) → ancho espectral
+              → outputs/spectral_width/<grupo>/YYYYMMDD.pickle
 ```
 
-Se define un grupo de estaciones por volcán en `config_tremor.py`. El sistema guarda siempre el archivo con mayor cobertura temporal y más estaciones.
+Los resultados se grafican en dB (RSAM por banda + espectrograma SSAM) en `seis/plot_tremor.py` y en el reporte PDF (`report/`).
 
 ---
 
@@ -74,7 +83,8 @@ Se define un grupo de estaciones por volcán en `config_tremor.py`. El sistema g
 | Asociador de fases | PyOcto |
 | Localizador | NonLinLoc (Oct-tree, probabilístico) |
 | Magnitudes | SourceSpec (espectral, Mw/Ml/Mo) |
-| Tremor / spectral width | covseisnet ≥ 1.0 |
+| Tremor — SSAM / wavelet | NumPy / SciPy (FFT, Morlet) |
+| Tremor — spectral width | covseisnet ≥ 1.0 |
 | Modelo de velocidades | 1D por capas (red GEMA-UdeC) |
 
 ---
@@ -94,4 +104,6 @@ Se define un grupo de estaciones por volcán en `config_tremor.py`. El sistema g
 |---------|-------------|
 | `outputs/origins/*.txt` | Detecciones sísmicas (13 campos: tiempo, hipocentro, magnitudes, picks) |
 | `outputs/events/*.txt` | Catálogo final — un sismo único por archivo |
+| `outputs/ssam/<volcán>/<NET.STA.CHA>/YYYYMMDD.pickle` | SSAM diario por estación (512 frecuencias × 287 ventanas) |
+| `outputs/wavelet/<volcán>/<NET.STA.CHA>/YYYYMMDD.pickle` | Amplitud wavelet diaria por estación |
 | `outputs/spectral_width/<grupo>/YYYYMMDD.pickle` | Spectral width diario por grupo de estaciones |
