@@ -10,16 +10,20 @@ Pipeline automatizado para calcular parámetros espectrales de fuente sísmica �
 2. Extrae formas de onda desde un archivo SDS local para todas las estaciones.
 3. Corre [SourceSpec](https://github.com/seismicsource/sourcespec) en paralelo (inversión espectral de ondas S).
 4. Compila los resultados en un único CSV con todos los parámetros de fuente.
+5. Exporta el catálogo de entrada, con sus picks, junto a las magnitudes calculadas.
+
+Los catálogos finales incluyen solo eventos con un mínimo de estaciones con Mw válido (`MIN_STATIONS` en `config.py`, 4 por defecto).
 
 ---
 
-## Pipeline (3 pasos)
+## Pipeline (4 pasos)
 
 | Paso | Script | Descripción |
 |------|--------|-------------|
 | 1 | `job1__export_quakeml.py` | Convierte el catálogo a archivos QuakeML individuales por evento |
 | 2 | `job2__compute_magnitudes.py` | Extrae formas de onda y corre SourceSpec en paralelo |
 | 3 | `job3__export_csv.py` | Compila los resultados en `outputs/catalog_magnitudes.csv` |
+| 4 | `job4__export_catalog.py` | Une el catálogo con picks y las magnitudes en `outputs/catalog_magnitudes.txt` |
 
 Scripts adicionales de visualización: `plot_magnitudes.py` (diagramas Gutenberg-Richter) y `plot_seismicity.py` (mapa con secciones cruzadas).
 
@@ -41,7 +45,7 @@ Scripts adicionales de visualización: `plot_magnitudes.py` (diagramas Gutenberg
 - **[SourceSpec](https://github.com/seismicsource/sourcespec)** — inversión espectral de ondas S
 - **[ObsPy](https://docs.obspy.org/)** — lectura de formas de onda y QuakeML
 - **cartopy / matplotlib** — visualización
-- Python 3.10+, multiprocessing (20 workers por defecto)
+- Python 3.10, 3.11 o 3.12 (SourceSpec 1.8 requiere `matplotlib < 3.9` y `scipy < 1.14`), multiprocessing (20 workers por defecto)
 
 ---
 
