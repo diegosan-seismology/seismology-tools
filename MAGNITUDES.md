@@ -12,7 +12,7 @@ Pipeline automatizado para calcular parámetros espectrales de fuente sísmica �
 4. Compila los resultados en un único CSV con todos los parámetros de fuente.
 5. Exporta el catálogo de entrada, con sus picks, junto a las magnitudes calculadas.
 
-Los catálogos finales incluyen solo eventos en que Mw o Ml tiene un mínimo de estaciones (`MIN_STATIONS` en `config.py`, 4 por defecto).
+Los catálogos finales incluyen solo eventos en que Mw o Ml tiene un mínimo de estaciones (`MIN_STATIONS` en `config.py`, 4 por defecto). La magnitud que no lo alcanza se escribe como `nan`, y sin Mw válido también quedan en `nan` Mo, fc, t\*, ssd y radio.
 
 ---
 
